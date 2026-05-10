@@ -1,0 +1,15 @@
+/* @import url('https://fonts.googleapis.com/css2?family=Edu+AU+VIC+WA+NT+Guides:wght@400..700&family=Roboto+Condensed:ital,wght@0,100..900;1,100..900&display=swap');
+font-family: "Roboto Condensed", sans-serif;
+font-family: "Edu AU VIC WA NT Guides", cursive; */
+
+.home{
+    background-image: url(../img/baner-dec-left.png);
+}
+
+.about{
+    background-image: url(../img/about-bg.png);
+}
+
+.footer{
+    background-image: url(../img/contact-bg.png);
+}
